@@ -1,0 +1,58 @@
+# Designing Conversation as a Primitive, Not Just a Metaphor
+
+## The Capability
+
+Julie designs turn-based interactions where language creates accountability through conversational units. She understands dialogue structure at the primitive level.
+
+## Code Trails: Conversation as Infrastructure
+
+**The Problem:** Agents write code faster than humans can verify intent. Authorship and accountability decoupled.
+
+**The Primitive:** Human-verified review units that create conversational turns
+
+**How it works:**
+1. **Agent's turn:** Generate code, create story template
+2. **Human's turn:** Review, filter, verify what matters
+3. **Shared artifact:** A trail both agent and human stand behind
+
+**Key quote:**
+> "A code trail isn't 'what the agent thought happened.' It's what a human looked at, edited, and stood behind."
+
+This is fundamentally turn-based design—a unit that requires both participants to complete.
+
+## Speaker Notes: Conversational Rhythm
+
+Julie's speaker notes show sophisticated understanding of dialogue structure:
+
+```
+**What to say:**
+"This isn't hypothetical. Engineers at Amazon and Capital One are publicly saying:
+'I am near 100% using Claude. All I do is prompts and testing. Very rarely will I review code written.'
+
+[PAUSE for effect]
+
+Think about what that means..."
+```
+
+She designs for:
+- **Sequential revelation** (information unfolds turn by turn)
+- **Rhythm** (pauses, emphasis, callbacks)
+- **Audience response** (anticipating questions, leaving space)
+
+## Product Copy as Dialogue
+
+Landing page copy models how users think:
+
+> "For decades, writing code was how engineers understood systems. Every line typed built the mental model. Agents break that loop."
+
+This isn't lecturing—it's conversational. Acknowledges what the reader knows, introduces tension, offers resolution.
+
+## Why This Matters for Apple
+
+AI interactions are fundamentally conversational. Julie designs language that enables meaningful turns, not just clear instructions.
+
+## Source Evidence
+
+- `01-human-verified-by-default.md` - Code Trails as conversation primitive
+- `Principal-AI-Speaker-Notes-v2.md` - Conversational design in presentations
+- `Landing_Page_Copy_Gamma.md` - Product copy as dialogue

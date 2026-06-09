@@ -1,0 +1,42 @@
+# Lossless Translation: Compress Complexity Without Losing Truth
+
+## The Capability
+
+Julie translates deeply technical concepts into clear language while maintaining full technical fidelity. She finds the abstraction level where complexity becomes visible patterns.
+
+## Examples of Lossless Compression
+
+### "Comprehension Debt"
+**Technical reality:** When AI agents generate code, engineers inherit systems they didn't build, creating accumulated lack of understanding about system behavior that compounds over time.
+
+**Julie's compression:** "Comprehension debt"
+
+**Why it works:** Two words. Memorable. Analogizes to technical debt (engineers already understand). Spreads virally because it names something everyone felt but couldn't articulate.
+
+### "The Alignment Bottleneck"
+**Technical reality:** AI code generation velocity exceeds human verification capacity, creating a structural mismatch between production speed and validation throughput.
+
+**Julie's compression:** "The alignment bottleneck"
+
+**Why it works:** Identifies the constraint clearly. "Bottleneck" is systems thinking language. "Alignment" references the broader AI safety conversation.
+
+### Code Trails Manifesto
+**Technical concept:** Human-verified review units that make judgment continuous and create accountability through conversational primitives.
+
+**Julie's version:** "Done is not the same as correct. Your code already knows what should happen. Now you can see whether it did."
+
+**Why it works:** 3 sentences. Entire value proposition. No jargon. No oversimplification. Perfect fidelity.
+
+## The Pattern
+
+Julie doesn't dumb things down—she finds the right abstraction. Same information density as the technical version, but structured for human narrative processing.
+
+## Why This Matters for Apple
+
+Apple's design philosophy: Simple expression requires complex understanding. Julie has both.
+
+## Source Evidence
+
+- `Principal-AI-One-Pager-v2.md` - Terminology creation
+- `01-human-verified-by-default.md` - Code Trails manifesto
+- `Landing_Page_Copy_Gamma.md` - Product copy examples

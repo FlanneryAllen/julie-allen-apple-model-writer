@@ -1,0 +1,27 @@
+# Translate ambiguous, technical topics into human language anyone can understand
+
+## Apple's Preferred Qualification
+
+"Ability to translate ambiguous, technical topics into human language anyone can understand."
+
+## What This Requires
+
+- Deep technical comprehension (you can't translate what you don't understand)
+- Lossless compression (simplify without distortion)
+- Finding the right abstraction level where complexity becomes visible patterns
+- Maintaining technical fidelity while achieving narrative clarity
+- Creating memorable terminology for complex concepts
+
+## Why This Matters
+
+Most writers either understand systems OR explain them clearly. Apple needs both simultaneously. The writer must translate between technical architecture and human comprehension without losing truth.
+
+## Connection to Julie
+
+Julie treats "making it simple" and "making it true" as the same operation. She creates precise terminology that compresses complex system dynamics into memorable terms:
+
+- **"Comprehension debt"** - The accumulated lack of understanding about system behavior
+- **"Intent grounding"** - Making engineering intent explicit, version-controlled, validatable
+- **"The alignment bottleneck"** - Agents write code faster than humans can verify intent
+
+Evidence: `Principal-AI-One-Pager-v2.md`, `from-observability-to-intent.md` - Technical white papers that maintain engineering depth while being comprehensible to non-engineers.

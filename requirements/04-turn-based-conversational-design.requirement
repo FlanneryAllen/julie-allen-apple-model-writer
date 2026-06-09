@@ -1,0 +1,30 @@
+# Experience with turn-based, conversational design
+
+## Apple's Preferred Qualification
+
+"Experience with turn-based, conversational design."
+
+## What This Requires
+
+- Understanding conversation as a primitive, not just a metaphor
+- Designing for back-and-forth dialogue between human and machine
+- Creating accountability through conversational units
+- Structuring information for sequential revelation
+- Designing language that enables meaningful turns
+
+## Why This Matters
+
+AI interactions are fundamentally conversational. The model writer must design language that creates productive dialogue, not just clear instructions. Each turn must build on the last.
+
+## Connection to Julie
+
+Julie's Code Trails concept is fundamentally turn-based design: "A code trail isn't 'what the agent thought happened.' It's what a human looked at, edited, and stood behind."
+
+This creates a conversational primitive where:
+1. **Agent's turn:** Generate code, create story
+2. **Human's turn:** Review, filter, verify
+3. **Shared artifact:** A unit both can stand on
+
+Her speaker notes show sophisticated understanding of conversational rhythm, information sequencing, and how to structure dialogue.
+
+Evidence: `01-human-verified-by-default.md` (Code Trails as conversation primitive), `Principal-AI-Speaker-Notes-v2.md` (conversational design in presentation).

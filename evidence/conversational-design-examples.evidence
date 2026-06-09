@@ -1,0 +1,73 @@
+# Conversational Design Examples: Turn-Based Interaction Evidence
+
+## Code Trails: Conversation as Primitive
+
+**Location:** `/Users/julieallen/Desktop/2026 portfolio/FlanneryAllen/principalnarrative/content/blog/01-human-verified-by-default.md`
+
+**What it demonstrates:** Julie designs language that frames collaboration as a conversation primitive—a unit that requires both human and machine to complete.
+
+**Key quote:**
+> "A code trail isn't 'what the agent thought happened.' It's what a human looked at, edited, and stood behind."
+
+**The conversational structure:**
+1. **Agent's turn:** Generate code, create story template
+2. **Human's turn:** Review, filter, verify what matters
+3. **Shared artifact:** A trail both can stand behind
+
+**Additional insight:**
+> "A unit two engineers can both stand on."
+
+This is fundamentally about designing turn-based interaction where accountability emerges from conversation.
+
+---
+
+## Speaker Notes: Conversational Rhythm
+
+**Location:** `/Users/julieallen/Desktop/New Deck work/ALL Deck stuff/pitch decks/Principal-AI-Speaker-Notes-v2.md`
+
+**What it demonstrates:** Sophisticated understanding of conversational rhythm, information sequencing, dialogue structure.
+
+**Example structure:**
+```
+**What to say:**
+"This isn't hypothetical. Engineers at Amazon and Capital One are publicly saying:
+'I am near 100% using Claude. All I do is prompts and testing. Very rarely will I review code written.'
+
+[PAUSE for effect]
+
+Think about what that means..."
+```
+
+**Shows understanding of:**
+- Sequential revelation (information unfolds turn by turn)
+- Rhythm (pauses, emphasis, callbacks)
+- Audience response (anticipating questions, leaving space)
+
+---
+
+## Pitch Deck: Dialogue Architecture
+
+**Location:** `/Users/julieallen/Desktop/New Deck work/ALL Deck stuff/pitch decks/Principal-AI-Steel-Deck-FINAL.md`
+
+**What it demonstrates:** Structuring presentations as conversations, not lectures.
+
+**Turn-based reveal:**
+- Slide 1: Establish shared reality
+- Slide 2: Introduce tension
+- Slide 3: Show why existing solutions fail
+- Slide 4: Reveal new primitive
+- Slide 5: Demonstrate how it works
+- Slide 6: Prove with evidence
+
+Each slide is a turn in a conversation with the audience.
+
+---
+
+## Product Copy as Dialogue
+
+**Location:** `/Users/julieallen/Desktop/New Deck work/ALL Deck stuff/best of pitch decks/Landing_Page_Copy_Gamma.md`
+
+**Example of conversational product copy:**
+> "When agents write the code, engineers accumulate comprehension debt they didn't create. You didn't write it. You don't understand it. That debt compounds."
+
+This isn't explaining—it's having a conversation. Uses "you" to create direct engagement. Builds tension sentence by sentence.

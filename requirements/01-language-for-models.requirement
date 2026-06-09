@@ -1,0 +1,23 @@
+# Craft language our models can both use and learn from
+
+## Apple's Need
+
+"It's your responsibility to craft language our models can both use and learn from as well as be an active participant in the design process."
+
+## What This Requires
+
+- Language that is structured, not just eloquent
+- Writing that teaches patterns, not just describes outcomes
+- Understanding how models parse and learn from text
+- Creating frameworks that are both human-readable and machine-learnable
+- Designing language as infrastructure, not just documentation
+
+## Why This Matters
+
+Models learn from structure. Random eloquence doesn't teach—systematic clarity does. The writer must understand that language design IS system design when the system includes AI.
+
+## Connection to Julie
+
+Julie creates formal frameworks where language becomes executable infrastructure. Her Narrative Intelligence patent defines six algebraic operations (Propagate, Validate, Compose, Resonate, Cover, Drift) that models can learn as operations, not metaphors.
+
+Evidence: `Anthropic_Technical_Portfolio_v2.md` - Shows TypeScript interfaces for NarrativeUnit with explicit types, dependencies, and propagation rules.

@@ -1,0 +1,27 @@
+# Understand how the nuances of technical stacks and architecture influence writing and design
+
+## Apple's Minimum Qualification
+
+"An ability to understand how the nuances of technical stacks and architecture influence writing and design."
+
+## What This Requires
+
+- Understanding execution paradigms, runtime behavior, system topology
+- Knowing how implementation details change what you can promise
+- Recognizing when architecture creates constraints or opportunities for messaging
+- Designing language that respects technical reality
+- Creating frameworks that map to how systems actually work
+
+## Why This Matters
+
+Bad product copy promises things the stack can't deliver. Good product copy is constrained by technical reality. Great product copy reveals what the architecture makes newly possible.
+
+## Connection to Julie
+
+Julie has filed 20 patents across technical systems (2023-2026), all documenting infrastructure-level understanding. She writes white papers on "Scenario-Driven Systems" showing deep comprehension of how execution paradigms influence meaning.
+
+Key insight from her writing: "We don't summarize data into stories. We structure execution so the story already exists."
+
+This demonstrates understanding that technical architecture determines what kinds of narratives are possible.
+
+Evidence: `from-observability-to-intent.md`, Patent portfolio (20 patents documenting system topology), `Anthropic_Technical_Portfolio_v2.md`.

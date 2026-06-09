@@ -1,0 +1,74 @@
+# Technical Writing Samples: Evidence of Lossless Translation
+
+## White Paper: "From Observability to Intent"
+
+**Location:** `/Users/julieallen/Desktop/FlanneryAllen/codetrails/landing-page-demo/public/blog/from-observability-to-intent.md`
+
+**What it demonstrates:** Complete white paper-level exploration of how technical architecture influences meaning. Shows she understands execution paradigms, runtime behavior, and how systems produce understanding.
+
+**Key excerpt:**
+> "Modern software systems generate unprecedented volumes of data, yet remain increasingly difficult to understand, control, and trust. Observability has improved our ability to see what systems are doing, but it has not solved the deeper problem of comprehension..."
+
+**Framework introduced:**
+- **Observability** shows signals
+- **Scenarios** define meaning
+- **Stories** provide understanding
+
+**Core innovation:**
+> "We don't summarize data into stories. We structure execution so the story already exists."
+
+---
+
+## Technical Portfolio for Anthropic
+
+**Location:** `/Users/julieallen/Desktop/fresh job stuff/Anthropic/Anthropic_Technical_Portfolio_v2.md`
+
+**What it demonstrates:** Formal, mathematical frameworks for complex systems. Documents six algebraic operations as executable infrastructure.
+
+**TypeScript interface example:**
+```typescript
+interface NarrativeUnit {
+  id: string;
+  type: NarrativeUnitType;
+  layer: NarrativeLayer;
+  content: string;
+  implements?: string[];
+  dependsOn?: string[];
+  propagatesTo?: string[];
+  metadata: {
+    alignment_score: number;
+    validation_state: 'validated' | 'partial' | 'unvalidated';
+    last_updated: timestamp;
+    confidence: number;
+  }
+}
+```
+
+---
+
+## Cover Letter: Translating Technical to Narrative
+
+**Location:** `/Users/julieallen/Desktop/fresh job stuff/Anthropic/Anthropic_Application_Cover_Letter_v2.md`
+
+**What it demonstrates:** Julie translates 20-year communications infrastructure, 14 patents on narrative intelligence, context scaffolding architecture into clear, persuasive narrative without loss of technical depth.
+
+**Example of lossless compression:**
+
+**Technical:** "Narrative Intelligence System - formal system for treating organizational narratives as first-class, typed entities with explicit dependencies, propagation rules, and validation mechanisms"
+
+**Compressed:** "We make engineering intent explicit, version-controlled, and validatable."
+
+---
+
+## Product Copy: Landing Page
+
+**Location:** `/Users/julieallen/Desktop/New Deck work/ALL Deck stuff/best of pitch decks/Landing_Page_Copy_Gamma.md`
+
+**What it demonstrates:** Product copy that models how users think about problems.
+
+**Example:**
+> "For decades, writing code was how engineers understood systems. Every line typed built the mental model. Agents break that loop."
+
+> "Point an agent at your codebase. It explores. It generates story templates — what should happen for each task. You verify."
+
+This is conversational, not lecturing. Acknowledges what reader knows, introduces tension, offers resolution.

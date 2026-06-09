@@ -1,0 +1,47 @@
+# Julie Treats Language as Infrastructure, Not Just Communication
+
+## The Capability
+
+Julie doesn't write copy or documentation—she designs language systems that become executable infrastructure. Her writing creates frameworks that both humans and machines can use.
+
+## How It Works
+
+**Narrative Intelligence Patent:** Defines six algebraic operations
+- `Propagate`: Spread narrative through graph
+- `Validate`: Verify claims against evidence
+- `Compose`: Combine narrative units
+- `Resonate`: Measure narrative alignment
+- `Cover`: Map narrative completeness
+- `Drift`: Detect narrative divergence
+
+These aren't metaphors. They're operations that transform narrative graphs the way matrix operations transform numerical data.
+
+## Technical Implementation
+
+```typescript
+interface NarrativeUnit {
+  id: string;
+  type: NarrativeUnitType;  // story, positioning, feature, claim, metric
+  layer: NarrativeLayer;    // core_story → communication (6 layers)
+  content: string;
+  implements?: string[];     // Evidence backing this narrative
+  dependsOn?: string[];      // Narrative dependencies
+  propagatesTo?: string[];   // Where this narrative flows
+  metadata: {
+    alignment_score: number;
+    validation_state: 'validated' | 'partial' | 'unvalidated';
+    last_updated: timestamp;
+    confidence: number;
+  }
+}
+```
+
+## Why This Matters for Apple
+
+Models need to learn from structured language, not random eloquence. Julie's frameworks teach patterns that models can parse, validate, and execute.
+
+## Source Evidence
+
+- `Anthropic_Technical_Portfolio_v2.md` - Full system documentation
+- 14 patents on narrative intelligence systems (2023-2026)
+- ClaimValidator: 275 lines TypeScript implementing validation operations
